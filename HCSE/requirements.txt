@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+matplotlib
+scikit-learn>=1.4
+xgboost
+lightgbm
+catboost
+imbalanced-learn
+optuna
+scikit-posthocs
+emlearn
+torch
+tabulate
