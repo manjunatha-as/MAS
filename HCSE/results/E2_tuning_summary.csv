@@ -1,0 +1,2 @@
+model,default_inner_macro_f1,best_inner_macro_f1,gain,trials,minutes,best_params
+MLP,0.8755220541321324,0.8796811791642297,0.004159125032097366,12,10.405524248332949,"{""hidden"": 128, ""lr"": 0.003040682254485035, ""weight_decay"": 1.4595644710630334e-06}"
